@@ -1,0 +1,37 @@
+{
+  "dwd": {
+    "stadt": {
+      "station": "03379",
+      "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/air_temperature/historical/stundenwerte_TU_03379_19970701_20251231_hist.zip",
+      "zip_sha256": "c1386fc0637eb4db10455a7b1daf8b84132f23910c0fe922cf1a2127d9029377",
+      "selected_rows": 19228,
+      "uncompressed_sha256": "c24f9e519f4deaecf9c5965b75d7db6ed40948fef994cec52fbd66276d9cad5e"
+    },
+    "airport": {
+      "station": "01262",
+      "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/air_temperature/historical/stundenwerte_TU_01262_19920517_20251231_hist.zip",
+      "zip_sha256": "56d09edceb3c118087a1176860cfa0a4b5cb8cb207b0ad6cd969b53aea5a4eb9",
+      "selected_rows": 19228,
+      "uncompressed_sha256": "9213a0195a1cb0634b36cdef832586e94f791713920ce4ee7345932703fd6175"
+    }
+  },
+  "worldcover": {
+    "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N48E009_Map.tif",
+    "windows": {
+      "stadt": {
+        "column": 30155,
+        "row": 33802,
+        "width": 720,
+        "height": 480,
+        "sha256": "b4b022bdbea2437b7a031adba9152af9ad8f07bfecb10fb4355ae24e9b504ebe"
+      },
+      "airport": {
+        "column": 33401,
+        "row": 31588,
+        "width": 720,
+        "height": 480,
+        "sha256": "f207ad7e44cbda318edd8324fb8dec224ef2a9c10281df6f1feb3a174e1dc361"
+      }
+    }
+  }
+}

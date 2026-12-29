@@ -1,0 +1,4 @@
+src/** -text
+*.png binary
+*.rle binary
+*.gz binary

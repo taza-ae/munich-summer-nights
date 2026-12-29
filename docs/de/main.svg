@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="de" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="t desc" font-family="Helvetica Neue,Arial,sans-serif">
+<title id="t">Zwei Wetterstationen, zwei Temperaturkurven</title><desc id="desc">An 86 von 226 ausgewählten Morgen war es an der Stadtstation um 6 Uhr mindestens 3 °C wärmer. Um 8 Uhr waren es nur vier.</desc>
+<rect width="1200" height="1200" fill="white"/>
+<svg class="taza-mast" lang="de" xmlns="http://www.w3.org/2000/svg" width="1200" height="81" viewBox="0 0 1200 81" style="display:block;direction:ltr" role="img" aria-label="taza.ae · Taza Research · München  ·  Zwei Wetterstationen  ·  2015–2025 · KLIMA">
+ <rect width="1200" height="81" fill="#0E2A33"/><svg x="36" y="9" width="63" height="63" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#0E2A33"/><g transform="translate(28.00 25.84) scale(0.72)"><g fill="none" stroke="#E4572E" stroke-width="19" stroke-linecap="round"><path d="M68 116C58 146 28 142 25 164C23 181 45 184 45 169"/><path d="M88 126C87 152 64 160 66 179C68 192 85 189 82 178"/><path d="M132 116C142 146 172 142 175 164C177 181 155 184 155 169"/><path d="M112 126C113 152 136 160 134 179C132 192 115 189 118 178"/></g><circle cx="100" cy="80" r="56" fill="#E4572E"/><path d="M45 60Q100 40 155 60L158 80Q100 61 42 80Z" fill="#FFFFFF"/><ellipse cx="79" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><ellipse cx="121" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><rect x="71" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><rect x="113" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><path d="M89 120Q100 128 111 120" fill="none" stroke="#0E2A33" stroke-width="4" stroke-linecap="round"/></g></svg>
+ <text data-mast="logo" x="105" y="53" letter-spacing="-1.5" style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:43px;font-weight:750;fill:#FFF">taza.<tspan style="fill:#E4572E">ae</tspan></text>
+ <path d="M267 16V65" stroke="#446169" stroke-width="1.5"/>
+ <g text-anchor="start" direction="ltr">
+ <text data-mast="title" x="293" y="36"  style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:26px;font-weight:650;fill:#FFF">Taza Research</text>
+ <text data-mast="detail" x="293" y="63"  style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:21px;font-weight:450;fill:#B8D9D5">München  ·  Zwei Wetterstationen  ·  2015–2025</text></g>
+ <text data-mast="label" x="1150" y="49" text-anchor="end" letter-spacing="1.8" style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:21px;font-weight:650;fill:#F2F6F4">KLIMA</text></svg>
+
+<text x="48" y="145" font-size="46" font-weight="750" fill="#0E2A33" text-anchor="start" letter-spacing="-1.45">Zwei Wetterstationen, zwei Temperaturkurven</text>
+<text x="49" y="187" font-size="20" font-weight="510" fill="#46616B" text-anchor="start" letter-spacing="0">An 226 Sommertagen zeigten beide Stationen um 16 Uhr mindestens 25 °C und lagen höchstens 1 °C auseinander.</text>
+<rect x="48" y="219" width="1104" height="184" fill="#EDF4F2" rx="16"/>
+<text x="72" y="261" font-size="26" font-weight="710" fill="#0E2A33" text-anchor="start" letter-spacing="-0.5">Wie oft war es am nächsten Morgen in München-Stadt mindestens 3 °C wärmer?</text>
+<text x="72" y="337" font-size="26" font-weight="620" fill="#46616B" text-anchor="start" letter-spacing="0">06:00</text>
+<text x="358" y="340" font-size="35" font-weight="710" fill="#C64517" text-anchor="end" letter-spacing="-1">86 von 226</text>
+<rect x="72" y="362" width="286" height="12" fill="#D5E4E1" rx="6"/>
+<rect x="72" y="362" width="108.83185840707965" height="12" fill="#C64517" rx="3"/>
+<rect x="396" y="294" width="1" height="88" fill="#CADBD9" rx="0"/>
+<text x="438" y="337" font-size="26" font-weight="620" fill="#46616B" text-anchor="start" letter-spacing="0">07:00</text>
+<text x="724" y="340" font-size="35" font-weight="710" fill="#C64517" text-anchor="end" letter-spacing="-1">31 von 226</text>
+<rect x="438" y="362" width="286" height="12" fill="#D5E4E1" rx="6"/>
+<rect x="438" y="362" width="39.230088495575224" height="12" fill="#C64517" rx="3"/>
+<rect x="762" y="294" width="1" height="88" fill="#CADBD9" rx="0"/>
+<text x="804" y="337" font-size="26" font-weight="620" fill="#46616B" text-anchor="start" letter-spacing="0">08:00</text>
+<text x="1090" y="340" font-size="35" font-weight="710" fill="#C64517" text-anchor="end" letter-spacing="-1">4 von 226</text>
+<rect x="804" y="362" width="286" height="12" fill="#D5E4E1" rx="6"/>
+<rect x="804" y="362" width="5.061946902654867" height="12" fill="#C64517" rx="3"/>
+<text x="49" y="462" font-size="32" font-weight="710" fill="#0E2A33" text-anchor="start" letter-spacing="-0.8">Größter Abstand um 6 Uhr</text>
+<text x="1151" y="462" font-size="26" font-weight="600" fill="#46616B" text-anchor="end" letter-spacing="0">22. bis 23. Juni 2025</text>
+<circle cx="145" cy="504" r="9" fill="#C64517" stroke="none" stroke-width="0"/>
+<text x="165" y="512" font-size="24" font-weight="680" fill="#C64517" text-anchor="start" letter-spacing="0">München-Stadt</text>
+<circle cx="497" cy="504" r="9" fill="#00776F" stroke="none" stroke-width="0"/>
+<text x="517" y="512" font-size="24" font-weight="680" fill="#00776F" text-anchor="start" letter-spacing="0">München-Flughafen</text>
+<text x="1150" y="512" font-size="20" font-weight="520" fill="#46616B" text-anchor="end" letter-spacing="0">Lufttemperatur in °C</text>
+<rect x="962" y="560" width="56" height="336" fill="#F6ECE4" rx="6"/>
+<text x="105" y="903" font-size="20" font-weight="540" fill="#46616B" text-anchor="end" letter-spacing="0">12</text>
+<rect x="126" y="896" width="1010" height="1" fill="#CADBD9" rx="0"/>
+<text x="105" y="839" font-size="20" font-weight="540" fill="#46616B" text-anchor="end" letter-spacing="0">16</text>
+<rect x="126" y="832" width="1010" height="1" fill="#CADBD9" rx="0"/>
+<text x="105" y="775" font-size="20" font-weight="540" fill="#46616B" text-anchor="end" letter-spacing="0">20</text>
+<rect x="126" y="768" width="1010" height="1" fill="#CADBD9" rx="0"/>
+<text x="105" y="711" font-size="20" font-weight="540" fill="#46616B" text-anchor="end" letter-spacing="0">24</text>
+<rect x="126" y="704" width="1010" height="1" fill="#CADBD9" rx="0"/>
+<text x="105" y="647" font-size="20" font-weight="540" fill="#46616B" text-anchor="end" letter-spacing="0">28</text>
+<rect x="126" y="640" width="1010" height="1" fill="#CADBD9" rx="0"/>
+<text x="105" y="583" font-size="20" font-weight="540" fill="#46616B" text-anchor="end" letter-spacing="0">32</text>
+<rect x="126" y="576" width="1010" height="1" fill="#CADBD9" rx="0"/>
+<text x="136" y="935" font-size="19" font-weight="490" fill="#46616B" text-anchor="middle" letter-spacing="0">16:00</text>
+<text x="258" y="935" font-size="19" font-weight="490" fill="#46616B" text-anchor="middle" letter-spacing="0">18:00</text>
+<text x="380" y="935" font-size="19" font-weight="490" fill="#46616B" text-anchor="middle" letter-spacing="0">20:00</text>
+<text x="502" y="935" font-size="19" font-weight="490" fill="#46616B" text-anchor="middle" letter-spacing="0">22:00</text>
+<text x="624" y="935" font-size="19" font-weight="490" fill="#46616B" text-anchor="middle" letter-spacing="0">00:00</text>
+<text x="746" y="935" font-size="19" font-weight="490" fill="#46616B" text-anchor="middle" letter-spacing="0">02:00</text>
+<text x="868" y="935" font-size="19" font-weight="490" fill="#46616B" text-anchor="middle" letter-spacing="0">04:00</text>
+<text x="990" y="935" font-size="19" font-weight="660" fill="#0E2A33" text-anchor="middle" letter-spacing="0">06:00</text>
+<text x="1112" y="935" font-size="19" font-weight="490" fill="#46616B" text-anchor="middle" letter-spacing="0">08:00</text>
+<path d="M136 595.20L197 577.60L258 582.40L319 596.80L380 604.80L441 643.20L502 704.00L563 689.60L624 728.00L685 721.60L746 724.80L807 736.00L868 737.60L929 737.60L990 734.40L1051 726.40L1112 747.20" fill="none" stroke="#C64517" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="136" cy="595.2" r="4" fill="#C64517" stroke="white" stroke-width="1.5"/>
+<circle cx="197" cy="577.6" r="4" fill="#C64517" stroke="white" stroke-width="1.5"/>
+<circle cx="258" cy="582.4" r="4" fill="#C64517" stroke="white" stroke-width="1.5"/>
+<circle cx="319" cy="596.8" r="4" fill="#C64517" stroke="white" stroke-width="1.5"/>
+<circle cx="380" cy="604.8" r="4" fill="#C64517" stroke="white" stroke-width="1.5"/>
+<circle cx="441" cy="643.2" r="4" fill="#C64517" stroke="white" stroke-width="1.5"/>
+<circle cx="502" cy="704.0" r="4" fill="#C64517" stroke="white" stroke-width="1.5"/>
+<circle cx="563" cy="689.6" r="4" fill="#C64517" stroke="white" stroke-width="1.5"/>
+<circle cx="624" cy="728.0" r="4" fill="#C64517" stroke="white" stroke-width="1.5"/>
+<circle cx="685" cy="721.6" r="4" fill="#C64517" stroke="white" stroke-width="1.5"/>
+<circle cx="746" cy="724.8" r="4" fill="#C64517" stroke="white" stroke-width="1.5"/>
+<circle cx="807" cy="736.0" r="4" fill="#C64517" stroke="white" stroke-width="1.5"/>
+<circle cx="868" cy="737.6" r="4" fill="#C64517" stroke="white" stroke-width="1.5"/>
+<circle cx="929" cy="737.6" r="4" fill="#C64517" stroke="white" stroke-width="1.5"/>
+<circle cx="990" cy="734.4" r="8" fill="#C64517" stroke="white" stroke-width="1.5"/>
+<circle cx="1051" cy="726.4" r="4" fill="#C64517" stroke="white" stroke-width="1.5"/>
+<circle cx="1112" cy="747.2" r="4" fill="#C64517" stroke="white" stroke-width="1.5"/>
+<path d="M136 606.40L197 620.80L258 619.20L319 628.80L380 648.00L441 718.40L502 726.40L563 801.60L624 812.80L685 806.40L746 795.20L807 825.60L868 808.00L929 854.40L990 859.20L1051 787.20L1112 776.00" fill="none" stroke="#00776F" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="136" cy="606.4" r="4" fill="#00776F" stroke="white" stroke-width="1.5"/>
+<circle cx="197" cy="620.8" r="4" fill="#00776F" stroke="white" stroke-width="1.5"/>
+<circle cx="258" cy="619.2" r="4" fill="#00776F" stroke="white" stroke-width="1.5"/>
+<circle cx="319" cy="628.8" r="4" fill="#00776F" stroke="white" stroke-width="1.5"/>
+<circle cx="380" cy="648.0" r="4" fill="#00776F" stroke="white" stroke-width="1.5"/>
+<circle cx="441" cy="718.4" r="4" fill="#00776F" stroke="white" stroke-width="1.5"/>
+<circle cx="502" cy="726.4" r="4" fill="#00776F" stroke="white" stroke-width="1.5"/>
+<circle cx="563" cy="801.6" r="4" fill="#00776F" stroke="white" stroke-width="1.5"/>
+<circle cx="624" cy="812.8" r="4" fill="#00776F" stroke="white" stroke-width="1.5"/>
+<circle cx="685" cy="806.4" r="4" fill="#00776F" stroke="white" stroke-width="1.5"/>
+<circle cx="746" cy="795.2" r="4" fill="#00776F" stroke="white" stroke-width="1.5"/>
+<circle cx="807" cy="825.6" r="4" fill="#00776F" stroke="white" stroke-width="1.5"/>
+<circle cx="868" cy="808.0" r="4" fill="#00776F" stroke="white" stroke-width="1.5"/>
+<circle cx="929" cy="854.4" r="4" fill="#00776F" stroke="white" stroke-width="1.5"/>
+<circle cx="990" cy="859.2" r="8" fill="#00776F" stroke="white" stroke-width="1.5"/>
+<circle cx="1051" cy="787.2" r="4" fill="#00776F" stroke="white" stroke-width="1.5"/>
+<circle cx="1112" cy="776.0" r="4" fill="#00776F" stroke="white" stroke-width="1.5"/>
+<path d="M990 747.4L990 846.2" fill="none" stroke="#0E2A33" stroke-width="2" stroke-linecap="round"/>
+<rect x="935" y="775.8" width="110" height="42" fill="white" rx="6"/>
+<text x="990" y="804.8" font-size="24" font-weight="700" fill="#0E2A33" text-anchor="middle" letter-spacing="0">7,8 °C</text>
+<text x="49" y="990" font-size="20" font-weight="580" fill="#0E2A33" text-anchor="start" letter-spacing="0">Um 6 Uhr war es an 21 der 226 Morgen am Flughafen wärmer, um bis zu 2 °C. Viermal gab es Gleichstand.</text>
+<text x="49" y="1031" font-size="19" font-weight="500" fill="#46616B" text-anchor="start" letter-spacing="0">Die Grenze von 3 °C dient dem Vergleich. Die Stationen liegen 28,7 km auseinander. Die Ursache bleibt offen.</text>
+<rect x="48" y="1070" width="1104" height="1" fill="#CADBD9" rx="0"/>
+<text x="49" y="1104" font-size="21" font-weight="650" fill="#0E2A33" text-anchor="start" letter-spacing="0">Taza Research  ·  taza.ae/research/satellite/munich-summer-nights/  ·  CC BY 4.0</text>
+<text x="49" y="1139" font-size="17" font-weight="550" fill="#46616B" text-anchor="start" letter-spacing="0">Quelle · Deutscher Wetterdienst (DWD), Climate Data Center, 2015–2025. München-Stadt 03379, München-Flughafen 01262.</text>
+<text x="49" y="1171" font-size="19" font-weight="500" fill="#46616B" text-anchor="start" letter-spacing="0">Lufttemperatur in 2 m Höhe. Alle Zeiten in MESZ (UTC+2). Die Messwerte stammen von Bodenstationen.</text>
+</svg>

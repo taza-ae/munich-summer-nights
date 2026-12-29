@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="en" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="t desc" font-family="Helvetica Neue,Arial,sans-serif">
+<title id="t">Munich summer nights, hour by hour</title><desc id="desc">In two of four cases with a lead of at least 3°C at 08:00, the lead was below the threshold at 07:00.</desc>
+<rect width="1200" height="1200" fill="white"/>
+<svg class="taza-mast" lang="en" xmlns="http://www.w3.org/2000/svg" width="1200" height="81" viewBox="0 0 1200 81" style="display:block;direction:ltr" role="img" aria-label="taza.ae · Taza Research · Munich  ·  Two weather stations  ·  2015–2025 · CLIMATE">
+ <rect width="1200" height="81" fill="#0E2A33"/><svg x="36" y="9" width="63" height="63" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#0E2A33"/><g transform="translate(28.00 25.84) scale(0.72)"><g fill="none" stroke="#E4572E" stroke-width="19" stroke-linecap="round"><path d="M68 116C58 146 28 142 25 164C23 181 45 184 45 169"/><path d="M88 126C87 152 64 160 66 179C68 192 85 189 82 178"/><path d="M132 116C142 146 172 142 175 164C177 181 155 184 155 169"/><path d="M112 126C113 152 136 160 134 179C132 192 115 189 118 178"/></g><circle cx="100" cy="80" r="56" fill="#E4572E"/><path d="M45 60Q100 40 155 60L158 80Q100 61 42 80Z" fill="#FFFFFF"/><ellipse cx="79" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><ellipse cx="121" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><rect x="71" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><rect x="113" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><path d="M89 120Q100 128 111 120" fill="none" stroke="#0E2A33" stroke-width="4" stroke-linecap="round"/></g></svg>
+ <text data-mast="logo" x="105" y="53" letter-spacing="-1.5" style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:43px;font-weight:750;fill:#FFF">taza.<tspan style="fill:#E4572E">ae</tspan></text>
+ <path d="M267 16V65" stroke="#446169" stroke-width="1.5"/>
+ <g text-anchor="start" direction="ltr">
+ <text data-mast="title" x="293" y="36"  style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:26px;font-weight:650;fill:#FFF">Taza Research</text>
+ <text data-mast="detail" x="293" y="63"  style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:21px;font-weight:450;fill:#B8D9D5">Munich  ·  Two weather stations  ·  2015–2025</text></g>
+ <text data-mast="label" x="1150" y="49" text-anchor="end" letter-spacing="1.8" style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:21px;font-weight:650;fill:#F2F6F4">CLIMATE</text></svg>
+
+<text x="48" y="143" font-size="48" font-weight="750" fill="#0E2A33" text-anchor="start" letter-spacing="-1.35">Munich summer nights, hour by hour</text>
+<text x="49" y="183" font-size="23" font-weight="500" fill="#46616B" text-anchor="start" letter-spacing="0">226 summer afternoons with at least 25°C at both stations and at most 1°C between them at 16:00.</text>
+<text x="48" y="248" font-size="28" font-weight="700" fill="#0E2A33" text-anchor="start" letter-spacing="-0.55">How often was München-Stadt at least 3°C warmer than the airport?</text>
+<rect x="630.0" y="278" width="520" height="269" fill="#EDF4F2" rx="10"/>
+<text x="58" y="310" font-size="20" font-weight="620" fill="#46616B" text-anchor="start" letter-spacing="0">Afternoon and evening</text>
+<text x="657.0" y="310" font-size="20" font-weight="620" fill="#46616B" text-anchor="start" letter-spacing="0">Next day</text>
+<rect x="65.0" y="500.44" width="36" height="6.560000000000002" fill="#00776F" rx="1.5"/>
+<text x="83.0" y="491.44" font-size="20" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="0">4</text>
+<text x="83.0" y="533" font-size="19" font-weight="620" fill="#00776F" text-anchor="middle" letter-spacing="0">14</text>
+<rect x="122.4" y="503.72" width="36" height="3.2799999999999727" fill="#00776F" rx="1.5"/>
+<text x="140.4" y="494.72" font-size="20" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="0">2</text>
+<text x="140.4" y="533" font-size="19" font-weight="620" fill="#00776F" text-anchor="middle" letter-spacing="0">15</text>
+<rect x="179.8" y="507.0" width="36" height="0.0" fill="#00776F" rx="1.5"/>
+<text x="197.8" y="498.0" font-size="20" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="0">0</text>
+<text x="197.8" y="533" font-size="19" font-weight="620" fill="#00776F" text-anchor="middle" letter-spacing="0">16</text>
+<rect x="237.2" y="500.44" width="36" height="6.560000000000002" fill="#00776F" rx="1.5"/>
+<text x="255.2" y="491.44" font-size="20" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="0">4</text>
+<text x="255.2" y="533" font-size="19" font-weight="620" fill="#00776F" text-anchor="middle" letter-spacing="0">17</text>
+<rect x="294.6" y="503.72" width="36" height="3.2799999999999727" fill="#00776F" rx="1.5"/>
+<text x="312.6" y="494.72" font-size="20" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="0">2</text>
+<text x="312.6" y="533" font-size="19" font-weight="620" fill="#00776F" text-anchor="middle" letter-spacing="0">18</text>
+<rect x="352.0" y="500.44" width="36" height="6.560000000000002" fill="#00776F" rx="1.5"/>
+<text x="370.0" y="491.44" font-size="20" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="0">4</text>
+<text x="370.0" y="533" font-size="19" font-weight="620" fill="#00776F" text-anchor="middle" letter-spacing="0">19</text>
+<rect x="409.4" y="497.16" width="36" height="9.839999999999975" fill="#00776F" rx="1.5"/>
+<text x="427.4" y="488.16" font-size="20" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="0">6</text>
+<text x="427.4" y="533" font-size="19" font-weight="620" fill="#00776F" text-anchor="middle" letter-spacing="0">20</text>
+<rect x="466.8" y="467.64" width="36" height="39.360000000000014" fill="#00776F" rx="1.5"/>
+<text x="484.8" y="458.64" font-size="20" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="0">24</text>
+<text x="484.8" y="533" font-size="19" font-weight="620" fill="#00776F" text-anchor="middle" letter-spacing="0">21</text>
+<rect x="524.2" y="418.44" width="36" height="88.56" fill="#00776F" rx="1.5"/>
+<text x="542.2" y="409.44" font-size="20" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="0">54</text>
+<text x="542.2" y="533" font-size="19" font-weight="620" fill="#00776F" text-anchor="middle" letter-spacing="0">22</text>
+<rect x="581.6" y="392.2" width="36" height="114.80000000000001" fill="#00776F" rx="1.5"/>
+<text x="599.6" y="383.2" font-size="20" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="0">70</text>
+<text x="599.6" y="533" font-size="19" font-weight="620" fill="#00776F" text-anchor="middle" letter-spacing="0">23</text>
+<rect x="639.0" y="357.76" width="36" height="149.24" fill="#00776F" rx="1.5"/>
+<text x="657.0" y="348.76" font-size="20" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="0">91</text>
+<text x="657.0" y="533" font-size="19" font-weight="620" fill="#00776F" text-anchor="middle" letter-spacing="0">00</text>
+<rect x="696.4" y="343.0" width="36" height="164.0" fill="#00776F" rx="1.5"/>
+<text x="714.4" y="334.0" font-size="20" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="0">100</text>
+<text x="714.4" y="533" font-size="19" font-weight="620" fill="#00776F" text-anchor="middle" letter-spacing="0">01</text>
+<rect x="753.8" y="336.44" width="36" height="170.56" fill="#00776F" rx="1.5"/>
+<text x="771.8" y="327.44" font-size="20" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="0">104</text>
+<text x="771.8" y="533" font-size="19" font-weight="620" fill="#00776F" text-anchor="middle" letter-spacing="0">02</text>
+<rect x="811.1999999999999" y="349.56" width="36" height="157.44" fill="#00776F" rx="1.5"/>
+<text x="829.1999999999999" y="340.56" font-size="20" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="0">96</text>
+<text x="829.1999999999999" y="533" font-size="19" font-weight="620" fill="#00776F" text-anchor="middle" letter-spacing="0">03</text>
+<rect x="868.6" y="352.84000000000003" width="36" height="154.15999999999997" fill="#00776F" rx="1.5"/>
+<text x="886.6" y="343.84000000000003" font-size="20" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="0">94</text>
+<text x="886.6" y="533" font-size="19" font-weight="620" fill="#00776F" text-anchor="middle" letter-spacing="0">04</text>
+<rect x="926.0" y="347.92" width="36" height="159.07999999999998" fill="#00776F" rx="1.5"/>
+<text x="944.0" y="338.92" font-size="20" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="0">97</text>
+<text x="944.0" y="533" font-size="19" font-weight="620" fill="#00776F" text-anchor="middle" letter-spacing="0">05</text>
+<rect x="983.4" y="365.96000000000004" width="36" height="141.03999999999996" fill="#C64517" rx="1.5"/>
+<text x="1001.4" y="356.96000000000004" font-size="20" font-weight="700" fill="#C64517" text-anchor="middle" letter-spacing="0">86</text>
+<text x="1001.4" y="533" font-size="19" font-weight="620" fill="#C64517" text-anchor="middle" letter-spacing="0">06</text>
+<rect x="1040.8" y="456.16" width="36" height="50.839999999999975" fill="#C64517" rx="1.5"/>
+<text x="1058.8" y="447.16" font-size="20" font-weight="700" fill="#C64517" text-anchor="middle" letter-spacing="0">31</text>
+<text x="1058.8" y="533" font-size="19" font-weight="620" fill="#C64517" text-anchor="middle" letter-spacing="0">07</text>
+<rect x="1098.2" y="500.44" width="36" height="6.560000000000002" fill="#C64517" rx="1.5"/>
+<text x="1116.2" y="491.44" font-size="20" font-weight="700" fill="#C64517" text-anchor="middle" letter-spacing="0">4</text>
+<text x="1116.2" y="533" font-size="19" font-weight="620" fill="#C64517" text-anchor="middle" letter-spacing="0">08</text>
+<rect x="56" y="507" width="1093" height="1" fill="#CADBD9" rx="0"/>
+<text x="48" y="603" font-size="31" font-weight="710" fill="#0E2A33" text-anchor="start" letter-spacing="-0.6">Four mornings at 08:00. What happened at 07:00?</text>
+<text x="103" y="658" font-size="21" font-weight="650" fill="#46616B" text-anchor="middle" letter-spacing="0">06:00</text>
+<text x="223" y="658" font-size="21" font-weight="650" fill="#46616B" text-anchor="middle" letter-spacing="0">07:00</text>
+<text x="343" y="658" font-size="21" font-weight="650" fill="#46616B" text-anchor="middle" letter-spacing="0">08:00</text>
+<text x="447" y="658" font-size="21" font-weight="650" fill="#46616B" text-anchor="start" letter-spacing="0">Mornings</text>
+<circle cx="103" cy="692" r="11" fill="white" stroke="#90A9A7" stroke-width="2"/>
+<circle cx="223" cy="692" r="11" fill="white" stroke="#90A9A7" stroke-width="2"/>
+<circle cx="343" cy="692" r="11" fill="white" stroke="#90A9A7" stroke-width="2"/>
+<text x="500" y="701" font-size="25" font-weight="700" fill="#0E2A33" text-anchor="middle" letter-spacing="0">135</text>
+<circle cx="103" cy="739" r="11" fill="#C64517" stroke="#C64517" stroke-width="2"/>
+<circle cx="223" cy="739" r="11" fill="white" stroke="#90A9A7" stroke-width="2"/>
+<circle cx="343" cy="739" r="11" fill="white" stroke="#90A9A7" stroke-width="2"/>
+<text x="500" y="748" font-size="25" font-weight="700" fill="#0E2A33" text-anchor="middle" letter-spacing="0">58</text>
+<circle cx="103" cy="786" r="11" fill="#C64517" stroke="#C64517" stroke-width="2"/>
+<circle cx="223" cy="786" r="11" fill="#C64517" stroke="#C64517" stroke-width="2"/>
+<circle cx="343" cy="786" r="11" fill="white" stroke="#90A9A7" stroke-width="2"/>
+<text x="500" y="795" font-size="25" font-weight="700" fill="#0E2A33" text-anchor="middle" letter-spacing="0">24</text>
+<circle cx="103" cy="833" r="11" fill="white" stroke="#90A9A7" stroke-width="2"/>
+<circle cx="223" cy="833" r="11" fill="#C64517" stroke="#C64517" stroke-width="2"/>
+<circle cx="343" cy="833" r="11" fill="white" stroke="#90A9A7" stroke-width="2"/>
+<text x="500" y="842" font-size="25" font-weight="700" fill="#0E2A33" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="50" y="859" width="551" height="42" fill="#F9EEE9" rx="8"/>
+<circle cx="103" cy="880" r="11" fill="#C64517" stroke="#C64517" stroke-width="2"/>
+<circle cx="223" cy="880" r="11" fill="white" stroke="#90A9A7" stroke-width="2"/>
+<circle cx="343" cy="880" r="11" fill="#C64517" stroke="#C64517" stroke-width="2"/>
+<text x="500" y="889" font-size="25" font-weight="700" fill="#0E2A33" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="50" y="906" width="551" height="42" fill="#F9EEE9" rx="8"/>
+<circle cx="103" cy="927" r="11" fill="#C64517" stroke="#C64517" stroke-width="2"/>
+<circle cx="223" cy="927" r="11" fill="#C64517" stroke="#C64517" stroke-width="2"/>
+<circle cx="343" cy="927" r="11" fill="#C64517" stroke="#C64517" stroke-width="2"/>
+<text x="500" y="936" font-size="25" font-weight="700" fill="#0E2A33" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="635" y="630" width="514" height="319" fill="#EDF4F2" rx="13"/>
+<circle cx="667" cy="670" r="11" fill="#C64517" stroke="#C64517" stroke-width="2"/>
+<text x="696" y="678" font-size="21" font-weight="600" fill="#0E2A33" text-anchor="start" letter-spacing="0">City at least 3°C warmer</text>
+<circle cx="667" cy="715" r="11" fill="white" stroke="#90A9A7" stroke-width="2"/>
+<text x="696" y="723" font-size="21" font-weight="600" fill="#0E2A33" text-anchor="start" letter-spacing="0">Threshold missed</text>
+<rect x="664" y="748" width="454" height="1" fill="#CADBD9" rx="0"/>
+<text x="664" y="794" font-size="22" font-weight="610" fill="#0E2A33" text-anchor="start" letter-spacing="-0.25">All four dates also qualified at 06:00.</text>
+<text x="664" y="829" font-size="22" font-weight="610" fill="#0E2A33" text-anchor="start" letter-spacing="-0.25">Two fell below the cutoff at 07:00.</text>
+<text x="664" y="864" font-size="22" font-weight="610" fill="#0E2A33" text-anchor="start" letter-spacing="-0.25">On 1 August 2018, the gaps were</text>
+<text x="664" y="899" font-size="22" font-weight="610" fill="#0E2A33" text-anchor="start" letter-spacing="-0.25">3.2°C, then 2.5°C, then 3.2°C.</text>
+<text x="49" y="995" font-size="22" font-weight="600" fill="#0E2A33" text-anchor="start" letter-spacing="0">The six rows include all 226 mornings. The airport was warmer at 06:00 on 21 mornings.</text>
+<text x="49" y="1032" font-size="19" font-weight="500" fill="#46616B" text-anchor="start" letter-spacing="0">We chose the 3°C threshold for this comparison. The hourly records cannot establish what happened between readings.</text>
+<rect x="48" y="1070" width="1104" height="1" fill="#CADBD9" rx="0"/>
+<text x="49" y="1104" font-size="21" font-weight="650" fill="#0E2A33" text-anchor="start" letter-spacing="0">Taza Research  ·  taza.ae/research/satellite/munich-summer-nights/  ·  CC BY 4.0</text>
+<text x="49" y="1139" font-size="17" font-weight="550" fill="#46616B" text-anchor="start" letter-spacing="0">Source · Deutscher Wetterdienst (DWD), Climate Data Center, 2015–2025. München-Stadt 03379, München-Flughafen 01262.</text>
+<text x="49" y="1171" font-size="19" font-weight="500" fill="#46616B" text-anchor="start" letter-spacing="0">Air temperature at 2 m above ground. All times CEST (UTC+2). These observations come from ground stations.</text>
+</svg>

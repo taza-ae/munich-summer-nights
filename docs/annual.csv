@@ -1,0 +1,12 @@
+year,start_hour_cest,min_both_c,maximum_start_gap_c,next_hour_cest,threshold_c,matched,stadt_at_least_threshold,airport_at_least_threshold,stadt_warmer,same,airport_warmer,median_stadt_minus_airport_c,source
+2015,16,25.0,1.0,6,3.0,30,12,0,26,3,1,2.1,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+2016,16,25.0,1.0,6,3.0,14,5,0,12,0,2,2.25,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+2017,16,25.0,1.0,6,3.0,19,9,0,18,0,1,2.9,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+2018,16,25.0,1.0,6,3.0,31,18,0,30,0,1,3.2,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+2019,16,25.0,1.0,6,3.0,23,10,0,21,0,2,2.7,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+2020,16,25.0,1.0,6,3.0,13,7,0,11,0,2,3.0,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+2021,16,25.0,1.0,6,3.0,19,5,0,18,0,1,1.8,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+2022,16,25.0,1.0,6,3.0,22,5,0,19,0,3,1.5,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+2023,16,25.0,1.0,6,3.0,16,6,0,14,0,2,1.7,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+2024,16,25.0,1.0,6,3.0,21,2,0,17,1,3,2.0,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+2025,16,25.0,1.0,6,3.0,18,7,0,15,0,3,2.45,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0

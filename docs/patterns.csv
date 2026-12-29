@@ -1,0 +1,17 @@
+sample,test_06,test_07,test_08,mornings,n,source
+matched,0,0,0,135,226,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+matched,0,0,1,0,226,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+matched,0,1,0,5,226,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+matched,0,1,1,0,226,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+matched,1,0,0,58,226,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+matched,1,0,1,2,226,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+matched,1,1,0,24,226,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+matched,1,1,1,2,226,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+all_complete,0,0,0,677,1007,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+all_complete,0,0,1,1,1007,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+all_complete,0,1,0,18,1007,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+all_complete,0,1,1,0,1007,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+all_complete,1,0,0,202,1007,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+all_complete,1,0,1,5,1007,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+all_complete,1,1,0,88,1007,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0
+all_complete,1,1,1,16,1007,Deutscher Wetterdienst (DWD) · 03379 and 01262 · 2015–2025 · CC BY 4.0

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite Taza Research for the comparison. Credit Deutscher Wetterdienst for the air temperatures and station metadata and ESA WorldCover for the 2021 land cover as described in NOTICE.md."
+title: "Munich summer nights, hourly air temperatures at two DWD stations in 2015–2025 and surrounding land cover in 2021"
+type: dataset
+authors:
+  - name: "Taza Research"
+    website: "https://taza.ae/research/"
+version: "1.0.0"
+url: "https://taza.ae/research/satellite/munich-summer-nights/"
+repository-code: "https://github.com/taza-ae/munich-summer-nights"
+abstract: "We compare the same 226 nights after two Munich weather stations recorded at least 25°C and were within 1°C of each other at 16:00 CEST. The next morning the city station was at least 3°C warmer on 86 dates at six, 31 at seven and four at eight. The hourly ground observations span eleven summers. A separate 2021 satellite map describes land cover around the stations. The archive includes all 1,012 candidate afternoons, the 1,007 complete pairs, 720 settings and a calendar check."
+license: CC-BY-4.0
+keywords: ["Munich", "München-Stadt", "München-Flughafen", "Germany", "air temperature", "hourly observations", "Deutscher Wetterdienst", "summer nights", "ESA WorldCover", "land cover", "Taza Research"]

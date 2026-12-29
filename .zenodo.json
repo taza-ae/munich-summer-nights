@@ -1,0 +1,15 @@
+{
+  "title": "Munich summer nights, hourly air temperatures at two DWD stations in 2015–2025 and surrounding land cover in 2021",
+  "upload_type": "dataset",
+  "creators": [{"name":"Taza Research","type":"organizational"}],
+  "version": "v1.0.0",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "keywords": ["Munich", "München-Stadt", "München-Flughafen", "Germany", "air temperature", "hourly observations", "Deutscher Wetterdienst", "summer nights", "ESA WorldCover", "land cover", "Taza Research"],
+  "description": "<p>On 226 summer afternoons from 2015 to 2025, München-Stadt and München-Flughafen recorded at least 25°C and were within 1°C of each other at 16:00 CEST. The next morning the city station was at least 3°C warmer on 86 dates at 06:00, 31 at 07:00 and four at 08:00. On two of those four dates the difference was below 3°C at 07:00. The airport was warmer on 21 mornings at 06:00.</p><p>The study covers 1,012 afternoons and their following mornings. Of these, 1,007 have complete hourly observations at both stations from 14:00 to 08:00. Each date can be inspected individually. The archive includes DWD source excerpts, equipment records, both calendars, 720 selection settings, a standalone interactive page, figures in English and German, source code and tests. The thresholds are analytical choices.</p><p>The temperatures come from Deutscher Wetterdienst (DWD) instruments two metres above ground. A separate 2021 satellite classification describes land cover within four radii. The observations cannot determine the cause of a difference, measure a citywide heat island or establish a climate trend.</p><p>Taza Research selected dates and calculated hourly differences and class shares. Data and graphics are available under CC BY 4.0. Source code is under MIT. Preserve the DWD credit and, for the map, © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. Zanaga et al. (2022), ESA WorldCover 10 m 2021 v200, doi:10.5281/zenodo.7254221.</p>",
+  "related_identifiers": [
+    {"identifier":"https://taza.ae/research/satellite/munich-summer-nights/","relation":"isDescribedBy"},
+    {"identifier":"https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/air_temperature/historical/","relation":"isDerivedFrom","resource_type":"dataset"},
+    {"identifier":"10.5281/zenodo.7254221","relation":"isDerivedFrom","resource_type":"dataset"}
+  ]
+}

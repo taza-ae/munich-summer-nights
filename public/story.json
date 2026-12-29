@@ -1,0 +1,74 @@
+{
+  "id": "munich-summer-nights",
+  "category": "Satellite lab",
+  "title": "How often were two Munich weather stations at least 3°C apart?",
+  "dek": "On 226 summer afternoons from 2015 to 2025, both stations recorded at least 25°C and were within 1°C of each other at 16:00. The next morning, München-Stadt was at least 3°C warmer than München-Flughafen on 86 dates at 06:00, 31 at 07:00 and four at 08:00.",
+  "period": "Summers 2015–2025",
+  "stat": "86 of 226",
+  "unit": "selected mornings with at least a 3°C lead at München-Stadt at 06:00",
+  "question": "How much does the hour matter?",
+  "alt": "Across 226 selected mornings, the München-Stadt station was at least 3°C warmer than the airport on 86 dates at 06:00, 31 at 07:00 and four at 08:00. Lines show the largest 06:00 difference, on 23 June 2025.",
+  "caption": "DWD air temperatures measured two metres above ground. The chart shows the same 226 dates at three different hours and the individual night with the largest gap at 06:00.",
+  "sections": [
+    {
+      "title": "A warm Sunday afternoon",
+      "paragraphs": [
+        "On 22 June 2025 at 16:00, München-Stadt measured 30.8°C. At München-Flughafen the thermometer read 30.1°C. The two weather stations, 28.7 kilometres apart, were just 0.7°C apart on the scale.",
+        "At 06:00 the next morning the readings were 22.1°C and 14.3°C. That 7.8°C gap was the largest at this hour in the eleven summers we checked. By 08:00 the readings were 21.3°C and 19.5°C. The gap was 1.8°C.",
+        "We wanted to see how often the choice of hour mattered on mornings after similar afternoons. We required both stations to record at least 25°C at 16:00, with a difference of no more than 1°C. That gave us 226 afternoons."
+      ]
+    },
+    {
+      "title": "Why four at eight does not mean four all morning",
+      "paragraphs": [
+        "München-Stadt was at least 3°C warmer on 86 of those dates at 06:00. By 08:00 only four dates met the same test. All four had also qualified at 06:00, but two fell below the threshold at 07:00. Another five qualified only at 07:00 out of these three hours.",
+        "On 30 of the 86 dates the two stations were back within 1°C at 08:00. The median difference across all 226 dates fell from 2.4°C at 06:00 to 0.7°C at 08:00.",
+        "The airport was warmer on 21 of the 226 mornings at 06:00. On 11 June 2019 it was 15.7°C there against 13.7°C at München-Stadt. That was the largest reversal. Four mornings had equal readings."
+      ]
+    },
+    {
+      "title": "What counts as a gap?",
+      "paragraphs": [
+        "The 3°C threshold is a choice for this comparison. It refers to the difference between the two readings at the selected hour. If we instead ask whether the signed difference grew by at least 3°C from 16:00 to 06:00, the count is 67.",
+        "Tighten the allowed afternoon difference to half a degree. Now 40 of 123 mornings meet the 3°C test at 06:00. Widen it to two degrees and 148 of 378 do. The choice affects both the count and the number of dates under consideration."
+      ]
+    }
+  ],
+  "method": "The Deutscher Wetterdienst archive reports hourly air temperature in UTC. We converted each timestamp to Europe/Berlin local time. Summer dates here use CEST, two hours ahead of UTC. The default pair compares 14:00 UTC with 04:00 UTC the next day.",
+  "limits": "Two weather stations cannot establish temperatures across Munich, inside homes or at other airports. Differences in elevation, instrument surroundings and the weather at each site can matter. The comparison cannot identify a cause, quantify an urban heat island or establish a climate trend.",
+  "credit": "Taza Research. Air temperature and station metadata from Deutscher Wetterdienst (DWD), 2015–2025. © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. Zanaga et al. (2022).",
+  "sources": [
+    {
+      "name": "Deutscher Wetterdienst · Historical hourly air temperature records",
+      "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/air_temperature/historical/"
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 · Zanaga et al. (2022)",
+      "url": "https://doi.org/10.5281/zenodo.7254221"
+    },
+    {
+      "name": "DWD · München-Stadt 03379 observations and station history (ZIP)",
+      "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/air_temperature/historical/stundenwerte_TU_03379_19970701_20251231_hist.zip"
+    },
+    {
+      "name": "DWD · München-Flughafen 01262 observations and station history (ZIP)",
+      "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/air_temperature/historical/stundenwerte_TU_01262_19920517_20251231_hist.zip"
+    },
+    {
+      "name": "DWD · Air temperature fields and quality codes",
+      "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/air_temperature/DESCRIPTION_obsgermany_climate_hourly_air_temperature_en.pdf"
+    },
+    {
+      "name": "DWD · Terms of use",
+      "url": "https://opendata.dwd.de/climate_environment/CDC/Terms_of_use.pdf"
+    },
+    {
+      "name": "ESA WorldCover · Data access, method and attribution",
+      "url": "https://esa-worldcover.org/en/data-access"
+    },
+    {
+      "name": "ESA WorldCover · Tile N48E009, 2021 land cover (GeoTIFF)",
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N48E009_Map.tif"
+    }
+  ]
+}
